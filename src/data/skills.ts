@@ -1,7 +1,7 @@
 // Only technologies named in my projects. No proficiency levels on purpose.
-export const skillGroups: { key: 'backend' | 'data' | 'frontend' | 'analysis'; items: string[] }[] = [
-  { key: 'backend', items: ['Python', 'Flask', 'Flask-Login', 'Flask-WTF'] },
+// The 'methods' names are translated, so they live in src/i18n/*.ts (skills.methods).
+export const skillGroups: { key: 'web' | 'data' | 'methods'; items: string[] }[] = [
+  { key: 'web', items: ['Python', 'Flask', 'Flask-Login', 'Flask-WTF', 'Jinja2', 'Bootstrap 5'] },
   { key: 'data', items: ['SQLite', 'SQLAlchemy'] },
-  { key: 'frontend', items: ['Jinja2', 'Bootstrap 5'] },
-  { key: 'analysis', items: ['Systems Analysis', 'Systems Design'] },
+  { key: 'methods', items: [] },
 ]

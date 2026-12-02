@@ -1,4 +1,5 @@
 import { Code2, Database, Boxes, GitBranch, Mail, Linkedin, Github } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import Section from '../components/Section'
 import ProjectCard from '../components/ProjectCard'
 import Placeholder from '../components/Placeholder'
@@ -26,8 +27,8 @@ export default function Home() {
           <div className="hero-foot">
             <p className="lead">{t.hero.intro}</p>
             <div className="actions">
-              <a className="btn primary" href="/#projects">{t.hero.viewProjects}</a>
-              <a className="btn" href="/#contact">{t.hero.contact}</a>
+              <Link className="btn primary" to="/#projects">{t.hero.viewProjects}</Link>
+              <Link className="btn" to="/#contact">{t.hero.contact}</Link>
               <button className="btn disabled" disabled>{t.hero.cvSoon}</button>
             </div>
           </div>
@@ -43,7 +44,7 @@ export default function Home() {
           {skillGroups.map(g => (
             <div key={g.key}>
               <dt>{t.skills.groups[g.key]}</dt>
-              <dd>{g.items.map(i => <span key={i} className="tag">{i}</span>)}</dd>
+              <dd>{(g.key === 'methods' ? t.skills.methods : g.items).map(i => <span key={i} className="tag">{i}</span>)}</dd>
             </div>
           ))}
         </dl>
@@ -56,7 +57,6 @@ export default function Home() {
       <Section id="education" title={t.education.title}>
         <h3 className="item-title">{t.education.degree}</h3>
         <p>{t.education.school}</p>
-        <p className="muted">{t.education.period}: <Placeholder /></p>
       </Section>
 
       <Section id="experience" title={t.experience.title}>
@@ -66,7 +66,7 @@ export default function Home() {
             <div key={e.id}>
               <h3 className="item-title">{item.role}</h3>
               <p>{item.text}</p>
-              <p className="muted">{e.period ?? <Placeholder />}</p>
+              {e.period && <p className="muted">{e.period}</p>}
             </div>
           )
         })}
