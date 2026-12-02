@@ -2,6 +2,7 @@ import { Code2, Database, Boxes, GitBranch, Mail, Linkedin, Github } from 'lucid
 import { Link } from 'react-router-dom'
 import Section from '../components/Section'
 import ProjectCard from '../components/ProjectCard'
+import CvButtons from '../components/CvButtons'
 import Placeholder from '../components/Placeholder'
 import { useLang } from '../i18n/LanguageContext'
 import { profile } from '../data/profile'
@@ -12,7 +13,8 @@ import { experience } from '../data/experience'
 const icons = [Code2, Database, Boxes, GitBranch]
 
 export default function Home() {
-  const { t } = useLang()
+  const { t, lang } = useLang()
+  const cvFile = profile.cv[lang]
   const contacts = [
     { key: 'email', label: t.contact.email, value: profile.email, href: profile.email && `mailto:${profile.email}`, Icon: Mail },
     { key: 'linkedin', label: t.contact.linkedin, value: profile.linkedin, href: profile.linkedin, Icon: Linkedin },
@@ -29,7 +31,7 @@ export default function Home() {
             <div className="actions">
               <Link className="btn primary" to="/#projects">{t.hero.viewProjects}</Link>
               <Link className="btn" to="/#contact">{t.hero.contact}</Link>
-              <button className="btn disabled" disabled>{t.hero.cvSoon}</button>
+              {cvFile ? <a className="btn" href={cvFile} download>{t.cv.download}</a> : <button className="btn disabled" disabled>{t.hero.cvSoon}</button>}
             </div>
           </div>
         </div>
@@ -41,10 +43,10 @@ export default function Home() {
 
       <Section id="skills" title={t.skills.title} intro={t.skills.intro}>
         <dl className="skills">
-          {skillGroups.map(g => (
+          {skillGroups.filter(g => g.items.length > 0).map(g => (
             <div key={g.key}>
               <dt>{t.skills.groups[g.key]}</dt>
-              <dd>{(g.key === 'methods' ? t.skills.methods : g.items).map(i => <span key={i} className="tag">{i}</span>)}</dd>
+              <dd><ul className="tags">{g.items.map(i => <li key={i} className="tag">{i}</li>)}</ul></dd>
             </div>
           ))}
         </dl>
@@ -88,6 +90,7 @@ export default function Home() {
               {value ? <a href={href!}>{value}</a> : <Placeholder />}</li>
           ))}
         </ul>
+        <CvButtons />
       </Section>
     </main>
   )

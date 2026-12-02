@@ -1,4 +1,4 @@
-# Tong My An — Bilingual Portfolio (v1.1)
+# Tong My An — Bilingual Portfolio (v1.2)
 
 React + TypeScript + Vite + React Router + Lucide. Plain CSS. English (default) and Vietnamese.
 
@@ -31,8 +31,17 @@ Vietnamese must match English's structure: TypeScript reports an error if a key 
 - No images yet; real content only. Put them in `src/assets/` when available.
 
 ## Revision log
+- **v1.2**: Blood Donation project removed; NEU STORE page expanded (overview, team functionality, my contributions, full technology tags); About, Skills (4 categories) and both languages updated; Coming Soon CV area in Contact; routing fallback files for hosting.
 - **v1.1**: refined EN/VI wording; skills regrouped into Web development / Database / Methods; project pages no longer show development notes or placeholder links; hero buttons use in-app links; anchor scrolling fixed on mobile and repeat clicks.
 - **v1.0**: first version. Restore with `git checkout v1.0`.
 
 ## Still to fill in
-Contact details, project features (implemented vs planned), Blood Donation technologies/diagrams, repo/demo links, CV files (Stage 3).
+Contact details, NEU STORE repo/demo links or screenshots, education dates, tutoring details, CV files (Stage 3).
+
+## Activating the CV buttons later
+1. Create `public/cv/` and add the verified `CV_Tong_My_An_EN.pdf` and/or `CV_Tong_My_An_VI.pdf`.
+2. In `src/data/profile.ts` set `cv.en` to `'/cv/CV_Tong_My_An_EN.pdf'` (and `cv.vi` likewise).
+That button becomes a download link automatically; until then it stays disabled as "Coming soon".
+
+## Hosting note
+Project pages like `/projects/neu-store` work in `npm run dev` and `npm run preview`. On Netlify (`public/_redirects`) and Vercel (`vercel.json`) the fallback is included. GitHub Pages needs a different setup; ask before using it.

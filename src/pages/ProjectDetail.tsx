@@ -10,7 +10,6 @@ export default function ProjectDetail() {
   const L = t.projects.labels
   if (!project) return <main className="wrap detail"><p>{t.projects.notFound}</p><Link to="/#projects">{t.projects.back}</Link></main>
   const item = t.projects.items[project.slug as keyof typeof t.projects.items]
-  const hasLinks = Boolean(project.repo || project.demo)
   // Sections without real data are hidden, never shown as placeholders.
   return (
     <main className="wrap detail">
@@ -20,12 +19,17 @@ export default function ProjectDetail() {
       <div className="detail-grid">
         <aside>
           <h2>{L.status}</h2><p>{t.projects.academic}</p>
-          {project.tech.length > 0 && <><h2>{L.stack}</h2><p>{project.tech.map(x => <span key={x} className="tag">{x}</span>)}</p></>}
-          {hasLinks && <><h2>{L.links}</h2>
+          {project.group && <><h2>{L.type}</h2><p>{t.projects.group}</p></>}
+          {project.tech.length > 0 && <><h2>{L.stack}</h2><ul className="tags">{project.tech.map(x => <li key={x} className="tag">{x}</li>)}</ul></>}
+          {(project.repo || project.demo) && <><h2 className="gap">{L.links}</h2>
             {project.repo && <p><a href={project.repo}>{L.repo}</a></p>}
             {project.demo && <p><a href={project.demo}>{L.demo}</a></p>}</>}
         </aside>
-        <div><h2>{L.overview}</h2><p className="prose">{item.overview}</p></div>
+        <div>
+          <h2>{L.overview}</h2><p className="prose">{item.overview}</p>
+          {item.features.length > 0 && <><h2>{L.features}</h2><ul className="bullets">{item.features.map(x => <li key={x}>{x}</li>)}</ul></>}
+          {item.contributions.length > 0 && <><h2>{L.contributions}</h2><p className="muted">{L.contribIntro}</p><ul className="bullets">{item.contributions.map(x => <li key={x}>{x}</li>)}</ul></>}
+        </div>
       </div>
     </main>
   )

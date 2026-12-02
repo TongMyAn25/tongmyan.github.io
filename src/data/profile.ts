@@ -7,5 +7,5 @@ export const profile = {
   linkedin: null as string | null,  // full URL
   github: null as string | null,    // full URL
   // CV buttons stay inactive until the verified files exist (Stage 3).
-  cv: { en: null as string | null, vi: null as string | null }, // e.g. '/cv/CV_Tong_My_An_EN.pdf'
+  cv: { en: null as string | null, vi: null as string | null }, // activate later: put the PDF in public/cv/ and set e.g. '/cv/CV_Tong_My_An_EN.pdf'
 }

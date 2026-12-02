@@ -1,7 +1,8 @@
-// Only technologies named in my projects. No proficiency levels on purpose.
-// The 'methods' names are translated, so they live in src/i18n/*.ts (skills.methods).
-export const skillGroups: { key: 'web' | 'data' | 'methods'; items: string[] }[] = [
-  { key: 'web', items: ['Python', 'Flask', 'Flask-Login', 'Flask-WTF', 'Jinja2', 'Bootstrap 5'] },
-  { key: 'data', items: ['SQLite', 'SQLAlchemy'] },
-  { key: 'methods', items: [] },
+// Only technologies named in NEU STORE. No proficiency levels on purpose.
+// Groups with no items are hidden automatically. Group names are in src/i18n/*.ts (skills.groups).
+export const skillGroups: { key: 'languages' | 'frameworks' | 'databases' | 'web'; items: string[] }[] = [
+  { key: 'languages', items: ['Python', 'JavaScript'] },
+  { key: 'frameworks', items: ['Flask', 'SQLAlchemy', 'Flask-Login', 'Flask-WTF', 'Jinja2', 'Bootstrap 5'] },
+  { key: 'databases', items: ['SQLite', 'SQL'] },
+  { key: 'web', items: ['HTML', 'CSS'] },
 ]
