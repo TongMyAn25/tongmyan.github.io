@@ -38,7 +38,14 @@ export const en = {
     { title: 'Systems analysis', text: 'Understanding requirements and designing systems.' },
   ] },
   contact: { title: 'Contact', intro: 'I am open to General IT internship opportunities.', email: 'Email', linkedin: 'LinkedIn', github: 'GitHub' },
-  cv: { title: 'CV', en: 'English CV', vi: 'Vietnamese CV', soon: 'Coming soon', download: 'Download CV' },
+ cv: {
+  title: 'Curriculum Vitae',
+  en: 'English CV',
+  vi: 'Vietnamese CV',
+  soon: 'Coming soon',
+  view: 'View CV',
+  download: 'Download CV',
+},
   footer: { note: 'Built with React and TypeScript.' },
 }
 export type Dict = typeof en

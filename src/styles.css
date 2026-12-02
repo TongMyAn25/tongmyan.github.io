@@ -77,3 +77,50 @@ nav a{text-decoration:none;color:var(--muted);transition:color .2s}nav a:hover{c
 .facts{margin:20px 0 0}.facts>div{display:grid;grid-template-columns:112px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.88rem}
 .facts dt{color:var(--muted)}.facts dd{margin:0}
 @media(max-width:820px){.hero-grid{grid-template-columns:1fr}.portrait{order:-1;max-width:300px;justify-self:start}}
+/* CV section */
+.cv-list {
+  display: grid;
+  max-width: 680px;
+  margin-top: 12px;
+}
+
+.cv-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+
+.cv-item:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.cv-item-title {
+  font-family: var(--display);
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+.cv-item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cv-item-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+@media (max-width: 560px) {
+  .cv-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

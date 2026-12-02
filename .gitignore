@@ -1,2 +1,13 @@
 node_modules
 dist
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+
+# Environment files
+.env
+.env.*
+!.env.example

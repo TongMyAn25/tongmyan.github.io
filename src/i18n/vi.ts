@@ -39,6 +39,13 @@ export const vi: Dict = {
     { title: 'Phân tích hệ thống', text: 'Tìm hiểu yêu cầu và thiết kế hệ thống.' },
   ] },
   contact: { title: 'Liên hệ', intro: 'Tôi sẵn sàng đón nhận các cơ hội thực tập trong lĩnh vực CNTT.', email: 'Email', linkedin: 'LinkedIn', github: 'GitHub' },
-  cv: { title: 'CV', en: 'CV tiếng Anh', vi: 'CV tiếng Việt', soon: 'Sắp có', download: 'Tải CV' },
+ cv: {
+  title: 'Hồ sơ ứng tuyển',
+  en: 'CV tiếng Anh',
+  vi: 'CV tiếng Việt',
+  soon: 'Sắp có',
+  view: 'Xem CV',
+  download: 'Tải CV',
+},
   footer: { note: 'Xây dựng bằng React và TypeScript.' },
 }
