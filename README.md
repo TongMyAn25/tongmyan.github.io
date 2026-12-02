@@ -1,4 +1,4 @@
-# Tong My An — Bilingual Portfolio (v1.2.1)
+# Tong My An — Bilingual Portfolio (v1.2.2)
 
 React + TypeScript + Vite + React Router + Lucide. Plain CSS. English (default) and Vietnamese.
 
@@ -25,12 +25,13 @@ Vietnamese must match English's structure: TypeScript reports an error if a key 
 
 ## Decisions
 - English is the default; the choice is saved in the browser (`localStorage`).
-- Project pages hide anything without real data. Only the Contact section still shows `<Placeholder />` tags, until real contact details exist.
+- Anything without real data is hidden, never shown as "To be added": project links and technologies, and Contact rows (email, LinkedIn, GitHub) appear only once a value is set in `src/data/profile.ts`.
 - CV buttons are disabled ("coming soon") until `profile.cv` holds verified file paths.
 - `BrowserRouter` is used. If hosting on GitHub Pages later, we will adjust routing.
-- No images yet; real content only. Put them in `src/assets/` when available.
+- Images: the only image is your own portrait, `src/assets/profile-portrait.jpeg` (never edited; the 4:5 crop is CSS only). No stock photos. Add other real images to `src/assets/`.
 
 ## Revision log
+- **v1.2.2**: Vietnamese intro and Contact intro reworded ("thực tập trong lĩnh vực CNTT"); empty Contact rows hidden instead of showing placeholders; README corrected.
 - **v1.2.1**: portrait added to the Hero (4:5 CSS crop of the untouched original photo) with a personal-information list; personal info now lives in `src/data/profile.ts` in both languages.
 - **v1.2**: Blood Donation project removed; NEU STORE page expanded (overview, team functionality, my contributions, full technology tags); About, Skills (4 categories) and both languages updated; Coming Soon CV area in Contact; routing fallback files for hosting.
 - **v1.1**: refined EN/VI wording; skills regrouped into Web development / Database / Methods; project pages no longer show development notes or placeholder links; hero buttons use in-app links; anchor scrolling fixed on mobile and repeat clicks.

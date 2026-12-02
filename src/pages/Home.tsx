@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 import Section from '../components/Section'
 import ProjectCard from '../components/ProjectCard'
 import CvButtons from '../components/CvButtons'
-import Placeholder from '../components/Placeholder'
 import { useLang } from '../i18n/LanguageContext'
 import { profile } from '../data/profile'
 import { projects } from '../data/projects'
@@ -20,6 +19,8 @@ export default function Home() {
     { key: 'linkedin', label: t.contact.linkedin, value: profile.linkedin, href: profile.linkedin, Icon: Linkedin },
     { key: 'github', label: t.contact.github, value: profile.github, href: profile.github, Icon: Github },
   ]
+  // Only contact rows with a real value are shown; empty ones are hidden.
+  const shown = contacts.filter(c => c.value && c.value.trim() && c.href)
   return (
     <main>
       <section className="hero">
@@ -96,12 +97,13 @@ export default function Home() {
       </Section>
 
       <Section id="contact" title={t.contact.title} intro={t.contact.intro}>
-        <ul className="contacts">
-          {contacts.map(({ key, label, value, href, Icon }) => (
-            <li key={key}><Icon size={18} aria-hidden /><span className="muted">{label}</span>
-              {value ? <a href={href!}>{value}</a> : <Placeholder />}</li>
-          ))}
-        </ul>
+        {shown.length > 0 && (
+          <ul className="contacts">
+            {shown.map(({ key, label, value, href, Icon }) => (
+              <li key={key}><Icon size={18} aria-hidden /><span className="muted">{label}</span><a href={href!}>{value}</a></li>
+            ))}
+          </ul>
+        )}
         <CvButtons />
       </Section>
     </main>

@@ -5,7 +5,7 @@ export const vi: Dict = {
   hero: {
     role: 'Sinh viên Công nghệ thông tin · Đại học Kinh tế Quốc dân, Hà Nội',
     headline: 'Học cách xây dựng hệ thống hữu ích.',
-    intro: 'Tôi là sinh viên năm ba ngành Công nghệ thông tin, đang tìm cơ hội thực tập CNTT tổng quát. Tôi đang tìm hiểu các hướng phát triển phần mềm, dữ liệu và cơ sở dữ liệu, công nghệ kinh doanh và ERP, phân tích hệ thống, và muốn học hỏi qua công việc thực tế.',
+    intro: 'Tôi là sinh viên năm ba ngành Công nghệ thông tin, đang tìm kiếm cơ hội thực tập trong lĩnh vực CNTT. Tôi quan tâm đến phát triển phần mềm, dữ liệu và cơ sở dữ liệu, công nghệ kinh doanh và ERP, cũng như phân tích hệ thống.',
     viewProjects: 'Xem dự án', contact: 'Liên hệ', cvSoon: 'CV — sắp có',
     portraitAlt: 'Ảnh chân dung của Tong My An',
     facts: { university: 'Trường', major: 'Ngành', year: 'Năm học', location: 'Địa điểm', objective: 'Mục tiêu' },
@@ -38,7 +38,7 @@ export const vi: Dict = {
     { title: 'Công nghệ kinh doanh và ERP', text: 'Cách phần mềm hỗ trợ quy trình kinh doanh.' },
     { title: 'Phân tích hệ thống', text: 'Tìm hiểu yêu cầu và thiết kế hệ thống.' },
   ] },
-  contact: { title: 'Liên hệ', intro: 'Tôi sẵn sàng cho các cơ hội thực tập CNTT tổng quát.', email: 'Email', linkedin: 'LinkedIn', github: 'GitHub' },
+  contact: { title: 'Liên hệ', intro: 'Tôi sẵn sàng đón nhận các cơ hội thực tập trong lĩnh vực CNTT.', email: 'Email', linkedin: 'LinkedIn', github: 'GitHub' },
   cv: { title: 'CV', en: 'CV tiếng Anh', vi: 'CV tiếng Việt', soon: 'Sắp có', download: 'Tải CV' },
   footer: { note: 'Xây dựng bằng React và TypeScript.' },
 }
