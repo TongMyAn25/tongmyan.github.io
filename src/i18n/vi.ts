@@ -1,0 +1,42 @@
+import type { Dict } from './en'
+export const vi: Dict = {
+  placeholder: 'Sẽ bổ sung',
+  nav: { about: 'Giới thiệu', skills: 'Kỹ năng', projects: 'Dự án', education: 'Học vấn', experience: 'Kinh nghiệm', interests: 'Định hướng', contact: 'Liên hệ' },
+  hero: {
+    role: 'Sinh viên Công nghệ thông tin · Đại học Kinh tế Quốc dân, Hà Nội',
+    headline: 'Học cách xây dựng những hệ thống hữu ích.',
+    intro: 'Tôi là sinh viên năm ba ngành Công nghệ thông tin, đang tìm cơ hội thực tập CNTT tổng quát và tìm hiểu các mảng phát triển phần mềm, dữ liệu và cơ sở dữ liệu, công nghệ kinh doanh và ERP, phân tích hệ thống.',
+    viewProjects: 'Xem dự án', contact: 'Liên hệ', cvSoon: 'CV — sắp có',
+  },
+  about: { title: 'Giới thiệu', body: [
+    'Tôi là sinh viên năm ba ngành Công nghệ thông tin tại Đại học Kinh tế Quốc dân (NEU), Hà Nội, Việt Nam.',
+    'Tôi đang trong giai đoạn tìm hiểu lĩnh vực phù hợp nhất với mình, vì vậy tôi mong muốn thực tập CNTT tổng quát để học hỏi từ công việc thực tế. Kinh nghiệm hiện tại của tôi đến từ các dự án ở trường và việc dạy kèm tiếng Anh.',
+  ] },
+  skills: { title: 'Kỹ năng chuyên môn', intro: 'Các công nghệ và phương pháp tôi đã dùng trong dự án học tập. Danh sách này sẽ được bổ sung khi tôi học thêm.',
+    groups: { backend: 'Backend', data: 'Dữ liệu và cơ sở dữ liệu', frontend: 'Giao diện', analysis: 'Phân tích và thiết kế' } },
+  projects: { title: 'Sản phẩm học tập tiêu biểu', intro: 'Hai dự án ở trường đại học. Cả hai là bài tập môn học, không phải sản phẩm thương mại.',
+    open: 'Xem chi tiết', back: 'Tất cả dự án', academic: 'Dự án học tập',
+    labels: { overview: 'Tổng quan', stack: 'Công nghệ', features: 'Tính năng', links: 'Liên kết', repo: 'Mã nguồn', demo: 'Bản demo', status: 'Trạng thái' },
+    featuresNote: 'Chi tiết tính năng chưa được bổ sung. Tính năng đã triển khai và tính năng dự kiến sẽ được liệt kê riêng.',
+    stackNote: 'Công nghệ chưa được bổ sung.',
+    notFound: 'Không tìm thấy dự án.',
+    items: {
+      'neu-store': { title: 'NEU STORE', type: 'Dự án học tập về phát triển web',
+        summary: 'Một ứng dụng web xây dựng cho môn học phát triển web ở trường đại học.',
+        overview: 'NEU STORE là một dự án học tập về phát triển web. Dự án được xây dựng bằng Python và Flask, dùng SQLite cùng SQLAlchemy để lưu dữ liệu, Flask-Login và Flask-WTF cho tài khoản người dùng và biểu mẫu, và template Jinja2 với giao diện Bootstrap 5.' },
+      'blood-donation': { title: 'Hệ thống quản lý hiến máu sinh viên', type: 'Dự án học tập về phân tích và thiết kế hệ thống',
+        summary: 'Nghiên cứu phân tích và thiết kế hệ thống cho việc quản lý chương trình hiến máu của sinh viên.',
+        overview: 'Đây là một dự án học tập về phân tích và thiết kế hệ thống. Đây là bài tập thiết kế, không phải hệ thống đã triển khai. Chi tiết phân tích và sơ đồ sẽ được bổ sung.' },
+    },
+  },
+  education: { title: 'Học vấn', degree: 'Công nghệ thông tin (sinh viên năm ba)', school: 'Đại học Kinh tế Quốc dân (NEU), Hà Nội, Việt Nam', period: 'Thời gian', gpa: 'Chưa liệt kê kết quả học tập.' },
+  experience: { title: 'Kinh nghiệm', items: { tutoring: { role: 'Dạy kèm tiếng Anh', text: 'Tôi đã có kinh nghiệm dạy kèm tiếng Anh. Môi trường, thời gian và nhiệm vụ cụ thể sẽ được bổ sung.' } } },
+  interests: { title: 'Định hướng nghề nghiệp', intro: 'Những lĩnh vực tôi muốn tìm hiểu qua kỳ thực tập.', items: [
+    { title: 'Phát triển phần mềm', text: 'Xây dựng ứng dụng web, như trong NEU STORE.' },
+    { title: 'Dữ liệu và cơ sở dữ liệu', text: 'Thiết kế và truy vấn dữ liệu có cấu trúc.' },
+    { title: 'Công nghệ kinh doanh và ERP', text: 'Cách phần mềm hỗ trợ quy trình kinh doanh.' },
+    { title: 'Phân tích hệ thống', text: 'Tìm hiểu yêu cầu và thiết kế hệ thống.' },
+  ] },
+  contact: { title: 'Liên hệ', intro: 'Tôi sẵn sàng cho các cơ hội thực tập CNTT tổng quát. Thông tin liên hệ sẽ được bổ sung.', email: 'Email', linkedin: 'LinkedIn', github: 'GitHub' },
+  footer: { note: 'Xây dựng bằng React và TypeScript.' },
+}

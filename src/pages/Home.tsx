@@ -1,0 +1,94 @@
+import { Code2, Database, Boxes, GitBranch, Mail, Linkedin, Github } from 'lucide-react'
+import Section from '../components/Section'
+import ProjectCard from '../components/ProjectCard'
+import Placeholder from '../components/Placeholder'
+import { useLang } from '../i18n/LanguageContext'
+import { profile } from '../data/profile'
+import { projects } from '../data/projects'
+import { skillGroups } from '../data/skills'
+import { experience } from '../data/experience'
+
+const icons = [Code2, Database, Boxes, GitBranch]
+
+export default function Home() {
+  const { t } = useLang()
+  const contacts = [
+    { key: 'email', label: t.contact.email, value: profile.email, href: profile.email && `mailto:${profile.email}`, Icon: Mail },
+    { key: 'linkedin', label: t.contact.linkedin, value: profile.linkedin, href: profile.linkedin, Icon: Linkedin },
+    { key: 'github', label: t.contact.github, value: profile.github, href: profile.github, Icon: Github },
+  ]
+  return (
+    <main>
+      <section className="hero">
+        <div className="wrap">
+          <p className="kicker">{t.hero.role}</p>
+          <h1>{t.hero.headline}</h1>
+          <div className="hero-foot">
+            <p className="lead">{t.hero.intro}</p>
+            <div className="actions">
+              <a className="btn primary" href="/#projects">{t.hero.viewProjects}</a>
+              <a className="btn" href="/#contact">{t.hero.contact}</a>
+              <button className="btn disabled" disabled>{t.hero.cvSoon}</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Section id="about" title={t.about.title}>
+        {t.about.body.map((p, i) => <p key={i} className="prose">{p}</p>)}
+      </Section>
+
+      <Section id="skills" title={t.skills.title} intro={t.skills.intro}>
+        <dl className="skills">
+          {skillGroups.map(g => (
+            <div key={g.key}>
+              <dt>{t.skills.groups[g.key]}</dt>
+              <dd>{g.items.map(i => <span key={i} className="tag">{i}</span>)}</dd>
+            </div>
+          ))}
+        </dl>
+      </Section>
+
+      <Section id="projects" title={t.projects.title} intro={t.projects.intro}>
+        <div className="project-list">{projects.map(p => <ProjectCard key={p.slug} project={p} />)}</div>
+      </Section>
+
+      <Section id="education" title={t.education.title}>
+        <h3 className="item-title">{t.education.degree}</h3>
+        <p>{t.education.school}</p>
+        <p className="muted">{t.education.period}: <Placeholder /></p>
+      </Section>
+
+      <Section id="experience" title={t.experience.title}>
+        {experience.map(e => {
+          const item = t.experience.items[e.id as keyof typeof t.experience.items]
+          return (
+            <div key={e.id}>
+              <h3 className="item-title">{item.role}</h3>
+              <p>{item.text}</p>
+              <p className="muted">{e.period ?? <Placeholder />}</p>
+            </div>
+          )
+        })}
+      </Section>
+
+      <Section id="interests" title={t.interests.title} intro={t.interests.intro}>
+        <ul className="interests">
+          {t.interests.items.map((it, i) => {
+            const Icon = icons[i]
+            return <li key={it.title}><Icon size={20} aria-hidden /><div><h3>{it.title}</h3><p className="muted">{it.text}</p></div></li>
+          })}
+        </ul>
+      </Section>
+
+      <Section id="contact" title={t.contact.title} intro={t.contact.intro}>
+        <ul className="contacts">
+          {contacts.map(({ key, label, value, href, Icon }) => (
+            <li key={key}><Icon size={18} aria-hidden /><span className="muted">{label}</span>
+              {value ? <a href={href!}>{value}</a> : <Placeholder />}</li>
+          ))}
+        </ul>
+      </Section>
+    </main>
+  )
+}

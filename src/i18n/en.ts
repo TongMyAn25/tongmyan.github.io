@@ -1,0 +1,42 @@
+export const en = {
+  placeholder: 'To be added',
+  nav: { about: 'About', skills: 'Skills', projects: 'Projects', education: 'Education', experience: 'Experience', interests: 'Interests', contact: 'Contact' },
+  hero: {
+    role: 'Information Technology student · National Economics University, Hanoi',
+    headline: 'Learning to build useful systems.',
+    intro: 'I am a third-year IT student looking for a General IT internship, and I am exploring software development, data and databases, business technology and ERP, and systems analysis.',
+    viewProjects: 'View projects', contact: 'Get in touch', cvSoon: 'CV — coming soon',
+  },
+  about: { title: 'About me', body: [
+    'I am a third-year Information Technology student at National Economics University (NEU) in Hanoi, Vietnam.',
+    'I am at the stage of exploring where my interests fit best, so I am seeking a General IT internship where I can learn from real work. My experience so far comes from university projects and English tutoring.',
+  ] },
+  skills: { title: 'Technical skills', intro: 'Technologies and methods I have used in my academic projects. This list will grow as I learn.',
+    groups: { backend: 'Backend', data: 'Data and databases', frontend: 'Interface', analysis: 'Analysis and design' } },
+  projects: { title: 'Selected academic work', intro: 'Two university projects. Both are coursework, not commercial products.',
+    open: 'Read more', back: 'All projects', academic: 'Academic project',
+    labels: { overview: 'Overview', stack: 'Technologies', features: 'Features', links: 'Links', repo: 'Source code', demo: 'Live demo', status: 'Status' },
+    featuresNote: 'Feature details have not been added yet. Implemented and planned features will be listed separately.',
+    stackNote: 'Technologies have not been added yet.',
+    notFound: 'Project not found.',
+    items: {
+      'neu-store': { title: 'NEU STORE', type: 'Academic web development project',
+        summary: 'A web application built for a university web development course.',
+        overview: 'NEU STORE is an academic web development project. It was built with Python and Flask, using SQLite with SQLAlchemy for data, Flask-Login and Flask-WTF for user accounts and forms, and Jinja2 templates styled with Bootstrap 5.' },
+      'blood-donation': { title: 'Student Blood Donation Management System', type: 'Academic systems analysis and design project',
+        summary: 'A systems analysis and design study of how a student blood donation programme could be managed.',
+        overview: 'This is an academic systems analysis and design project. It is a design exercise, not a deployed system. Details of the analysis and diagrams will be added.' },
+    },
+  },
+  education: { title: 'Education', degree: 'Information Technology (third-year student)', school: 'National Economics University (NEU), Hanoi, Vietnam', period: 'Dates', gpa: 'Results are not listed.' },
+  experience: { title: 'Experience', items: { tutoring: { role: 'English tutoring', text: 'I have tutored English. Setting, dates and responsibilities will be added.' } } },
+  interests: { title: 'Career interests', intro: 'Areas I want to explore through an internship.', items: [
+    { title: 'Software development', text: 'Building web applications, as in NEU STORE.' },
+    { title: 'Data and database', text: 'Designing and querying structured data.' },
+    { title: 'Business technology and ERP', text: 'How software supports business processes.' },
+    { title: 'Systems analysis', text: 'Understanding requirements and designing systems.' },
+  ] },
+  contact: { title: 'Contact', intro: 'I am open to General IT internship opportunities. Contact details will be added.', email: 'Email', linkedin: 'LinkedIn', github: 'GitHub' },
+  footer: { note: 'Built with React and TypeScript.' },
+}
+export type Dict = typeof en
