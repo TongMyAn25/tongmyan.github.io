@@ -1,4 +1,4 @@
-# Tong My An — Bilingual Portfolio (v1.2)
+# Tong My An — Bilingual Portfolio (v1.2.1)
 
 React + TypeScript + Vite + React Router + Lucide. Plain CSS. English (default) and Vietnamese.
 
@@ -31,6 +31,7 @@ Vietnamese must match English's structure: TypeScript reports an error if a key 
 - No images yet; real content only. Put them in `src/assets/` when available.
 
 ## Revision log
+- **v1.2.1**: portrait added to the Hero (4:5 CSS crop of the untouched original photo) with a personal-information list; personal info now lives in `src/data/profile.ts` in both languages.
 - **v1.2**: Blood Donation project removed; NEU STORE page expanded (overview, team functionality, my contributions, full technology tags); About, Skills (4 categories) and both languages updated; Coming Soon CV area in Contact; routing fallback files for hosting.
 - **v1.1**: refined EN/VI wording; skills regrouped into Web development / Database / Methods; project pages no longer show development notes or placeholder links; hero buttons use in-app links; anchor scrolling fixed on mobile and repeat clicks.
 - **v1.0**: first version. Restore with `git checkout v1.0`.
@@ -45,3 +46,6 @@ That button becomes a download link automatically; until then it stays disabled 
 
 ## Hosting note
 Project pages like `/projects/neu-store` work in `npm run dev` and `npm run preview`. On Netlify (`public/_redirects`) and Vercel (`vercel.json`) the fallback is included. GitHub Pages needs a different setup; ask before using it.
+
+## Changing the portrait
+Replace `src/assets/profile-portrait.jpeg` with another photo of the same name. The 4:5 crop is CSS only (`.portrait img` in `styles.css`; adjust `object-position` to move the crop). The original file is never altered.

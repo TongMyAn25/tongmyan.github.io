@@ -7,6 +7,8 @@ export const vi: Dict = {
     headline: 'Học cách xây dựng hệ thống hữu ích.',
     intro: 'Tôi là sinh viên năm ba ngành Công nghệ thông tin, đang tìm cơ hội thực tập CNTT tổng quát. Tôi đang tìm hiểu các hướng phát triển phần mềm, dữ liệu và cơ sở dữ liệu, công nghệ kinh doanh và ERP, phân tích hệ thống, và muốn học hỏi qua công việc thực tế.',
     viewProjects: 'Xem dự án', contact: 'Liên hệ', cvSoon: 'CV — sắp có',
+    portraitAlt: 'Ảnh chân dung của Tong My An',
+    facts: { university: 'Trường', major: 'Ngành', year: 'Năm học', location: 'Địa điểm', objective: 'Mục tiêu' },
   },
   about: { title: 'Giới thiệu', body: [
     'Tôi là sinh viên năm ba ngành Công nghệ thông tin tại Đại học Kinh tế Quốc dân (NEU), Hà Nội, Việt Nam. Tôi quan tâm đến phát triển phần mềm, dữ liệu và cơ sở dữ liệu, công nghệ kinh doanh và ERP, cùng phân tích hệ thống.',

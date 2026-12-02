@@ -23,17 +23,29 @@ export default function Home() {
   return (
     <main>
       <section className="hero">
-        <div className="wrap">
-          <p className="kicker">{t.hero.role}</p>
-          <h1>{t.hero.headline}</h1>
-          <div className="hero-foot">
-            <p className="lead">{t.hero.intro}</p>
-            <div className="actions">
-              <Link className="btn primary" to="/#projects">{t.hero.viewProjects}</Link>
-              <Link className="btn" to="/#contact">{t.hero.contact}</Link>
-              {cvFile ? <a className="btn" href={cvFile} download>{t.cv.download}</a> : <button className="btn disabled" disabled>{t.hero.cvSoon}</button>}
+        <div className="wrap hero-grid">
+          <div className="hero-text">
+            <p className="kicker">{t.hero.role}</p>
+            <h1>{t.hero.headline}</h1>
+            <div className="hero-foot">
+              <p className="lead">{t.hero.intro}</p>
+              <div className="actions">
+                <Link className="btn primary" to="/#projects">{t.hero.viewProjects}</Link>
+                <Link className="btn" to="/#contact">{t.hero.contact}</Link>
+                {cvFile ? <a className="btn" href={cvFile} download>{t.cv.download}</a> : <button className="btn disabled" disabled>{t.hero.cvSoon}</button>}
+              </div>
             </div>
           </div>
+          <figure className="portrait">
+            <div className="portrait-frame"><img src={profile.portrait} alt={t.hero.portraitAlt} /></div>
+            <figcaption>
+              <dl className="facts">
+                {(['university', 'major', 'year', 'location', 'objective'] as const).map(k => (
+                  <div key={k}><dt>{t.hero.facts[k]}</dt><dd>{profile.info[lang][k]}</dd></div>
+                ))}
+              </dl>
+            </figcaption>
+          </figure>
         </div>
       </section>
 

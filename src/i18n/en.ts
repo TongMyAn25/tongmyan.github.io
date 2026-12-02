@@ -6,6 +6,8 @@ export const en = {
     headline: 'Learning to build useful systems.',
     intro: 'I am a third-year IT student looking for a General IT internship. I am exploring software development, data and databases, business technology and ERP, and systems analysis, and I want to learn through real work.',
     viewProjects: 'View projects', contact: 'Get in touch', cvSoon: 'CV — coming soon',
+    portraitAlt: 'Portrait of Tong My An',
+    facts: { university: 'University', major: 'Major', year: 'Academic year', location: 'Location', objective: 'Objective' },
   },
   about: { title: 'About me', body: [
     'I am a third-year Information Technology student at National Economics University (NEU) in Hanoi, Vietnam. My interests include software development, data and databases, business technology and ERP, and systems analysis.',
